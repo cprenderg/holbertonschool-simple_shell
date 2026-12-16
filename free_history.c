@@ -13,7 +13,7 @@ void free_history(historylist_t *head)
 	}
 	if (head->next != NULL)
 	{
-		free_history(faisal);
+		free_history(head->next);
 	}
 	free(head->user_input);
 	free(head);
